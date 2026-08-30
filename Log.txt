@@ -1,0 +1,54 @@
+Input: Hello, this is a test.
+Samantha: en-US Female com.apple.voice.compact.en-US.Samantha
+Eddy: en-US Unspecified com.apple.eloquence.en-US.Eddy
+Flo: en-US Unspecified com.apple.eloquence.en-US.Flo
+Grandma: en-US Unspecified com.apple.eloquence.en-US.Grandma
+Grandpa: en-US Unspecified com.apple.eloquence.en-US.Grandpa
+Reed: en-US Unspecified com.apple.eloquence.en-US.Reed
+Rocko: en-US Unspecified com.apple.eloquence.en-US.Rocko
+Sandy: en-US Unspecified com.apple.eloquence.en-US.Sandy
+Shelley: en-US Unspecified com.apple.eloquence.en-US.Shelley
+Albert: en-US Unspecified com.apple.speech.synthesis.voice.Albert
+Bad News: en-US Unspecified com.apple.speech.synthesis.voice.BadNews
+Bahh: en-US Unspecified com.apple.speech.synthesis.voice.Bahh
+Bells: en-US Unspecified com.apple.speech.synthesis.voice.Bells
+Boing: en-US Unspecified com.apple.speech.synthesis.voice.Boing
+Bubbles: en-US Unspecified com.apple.speech.synthesis.voice.Bubbles
+Cellos: en-US Unspecified com.apple.speech.synthesis.voice.Cellos
+Wobble: en-US Unspecified com.apple.speech.synthesis.voice.Deranged
+Fred: en-US Male com.apple.speech.synthesis.voice.Fred
+Good News: en-US Unspecified com.apple.speech.synthesis.voice.GoodNews
+Jester: en-US Unspecified com.apple.speech.synthesis.voice.Hysterical
+Junior: en-US Unspecified com.apple.speech.synthesis.voice.Junior
+Kathy: en-US Unspecified com.apple.speech.synthesis.voice.Kathy
+Organ: en-US Unspecified com.apple.speech.synthesis.voice.Organ
+Superstar: en-US Unspecified com.apple.speech.synthesis.voice.Princess
+Ralph: en-US Unspecified com.apple.speech.synthesis.voice.Ralph
+Trinoids: en-US Unspecified com.apple.speech.synthesis.voice.Trinoids
+Whisper: en-US Unspecified com.apple.speech.synthesis.voice.Whisper
+Zarvox: en-US Unspecified com.apple.speech.synthesis.voice.Zarvox
+Kyoko: ja-JP Female com.apple.voice.compact.ja-JP.Kyoko
+Eddy: ja-JP Unspecified com.apple.eloquence.ja-JP.Eddy
+Flo: ja-JP Unspecified com.apple.eloquence.ja-JP.Flo
+Grandma: ja-JP Unspecified com.apple.eloquence.ja-JP.Grandma
+Grandpa: ja-JP Unspecified com.apple.eloquence.ja-JP.Grandpa
+Reed: ja-JP Unspecified com.apple.eloquence.ja-JP.Reed
+Rocko: ja-JP Unspecified com.apple.eloquence.ja-JP.Rocko
+Sandy: ja-JP Unspecified com.apple.eloquence.ja-JP.Sandy
+Shelley: ja-JP Unspecified com.apple.eloquence.ja-JP.Shelley
+Speaked
+3:55 Input: Hello, this is a test.
+Speech recognition authorized. Starting microphone transcription...
+Live Transcript: ハロ
+Live Transcript: ハロー
+Live Transcript: ハロークイズ
+Live Transcript: ハロークイズですヤッホ
+Live Transcript: ハロークイズですヤッホー
+Live Transcript: ハロークイズですヤッホーコン
+Live Transcript: ハロークイズですヤッホーコンチ
+Live Transcript: ハロークイズですヤッホーコンチャチ
+Live Transcript: ハロークイズですヤッホーコンチャ
+Live Transcript: ハロークイズですヤッホーコンチャ性感
+Live Transcript: ハロークイズですヤッホーコンチャ感じ
+Live Transcript: ハロークイズですヤッホーコンチャ感じか
+Live Transcript: ハロークイズですヤッホーコンチャ感じかこちら
