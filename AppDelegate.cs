@@ -3,6 +3,8 @@ using NaturalLanguage;
 using Speech;
 namespace LangLab;
 
+// https://share.gemini.google/TUxTijn6XLBf
+
 [Register("AppDelegate")]
 public class AppDelegate : NSApplicationDelegate
 {
